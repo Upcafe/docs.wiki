@@ -1,1 +1,3 @@
-Welcome to the docs wiki!
+
+![Logo](./assets/logo.svg)
+Welcome to Upcafe's Documentation wiki!
