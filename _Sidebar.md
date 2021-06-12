@@ -1,7 +1,7 @@
-![logo-full](https://github.com/FIPost/docs/blob/master/assets/logo-name.png)
+![logo-full](![Logo](./assets/logo.svg)
 
 ### Upcafe
-* [Home](https://github.com/FIPost/docs/wiki/Home)
+* [Home](https://github.com/Upcafe/docs/wiki/Home)
 
-### Design Patterns
-
+### Resources
+* [Design Patterns](https://github.com/Upcafe/docs/wiki/Design-Patterns)
