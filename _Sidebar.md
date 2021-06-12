@@ -1,13 +1,13 @@
 ![Logo](./assets/logo.svg)
 
 ### Upcafe
-* [Home](https://github.com/Upcafe/docs/wiki/Home)
+* [Home](./Home)
 
 ### Resources
-* [Design Patterns](https://github.com/Upcafe/docs/wiki/Design-Patterns)
+* [Design Patterns](./scripts/Design-Patterns)
 
 ## How to
-* [Microk8s](./HowTo/microk8s.md)
+* [Microk8s](./how-to/Microk8s)
 
 ### Scripts
-* [REST Performance Testing](https://github.com/Upcafe/docs/wiki/Design-Patterns)
+* [REST Performance Testing](./scripts/Rest-Performance-Testing)
