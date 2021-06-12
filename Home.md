@@ -1,3 +1,1 @@
-
-![Logo](./assets/logo.svg)
-Welcome to Upcafe's Documentation wiki! 🚀🚀
+# Welcome to our Upcafe's Wiki 🚀🚀
